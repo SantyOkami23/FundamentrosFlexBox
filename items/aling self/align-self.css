@@ -1,0 +1,17 @@
+.container {
+  display: flex;
+  border: 3px solid black;
+  height: 200px;
+}
+
+.item {
+  background-color: orchid;
+  color: rgb(90, 109, 170);
+  margin: 5px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.item:nth-child(1) { align-self: flex-start; }
+.item:nth-child(2) { align-self: center; }
+.item:nth-child(3) { align-self: flex-end; }

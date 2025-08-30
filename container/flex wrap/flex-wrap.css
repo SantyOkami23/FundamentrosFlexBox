@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  border: 3px solid black;
+  height: 200px;
+}
+
+.container {
+  /* flex-wrap: nowrap; 
+  flex-wrap: wrap;
+  flex-wrap: wrap-reverse; */
+
+   flex-wrap: wrap;
+}
+
+.item {
+  background-color: lightblue;
+  color: rgb(226, 89, 89);
+  margin: 5px;
+  padding: 20px;
+  border-radius: 8px;
+}

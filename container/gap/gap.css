@@ -1,0 +1,17 @@
+.container {
+  display: flex;
+  border: 3px solid black;
+  height: 200px;
+}
+
+.container {
+  gap: 40px; /* cambia el espaciado entre items */
+}
+
+.item {
+  background-color: orchid;
+  color: white;
+  margin: 5px;
+  padding: 20px;
+  border-radius: 8px;
+}

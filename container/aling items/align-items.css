@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  border: 3px solid black;
+  height: 200px;
+}
+
+.container {
+  align-items: stretch;
+  /* align-items: flex-start; */
+  /* align-items: flex-end; */
+  /* align-items: center; */
+  /* align-items: baseline; */
+}
+
+.item {
+  background-color: plum;
+  color: white;
+  margin: 5px;
+  padding: 20px;
+  border-radius: 8px;
+}

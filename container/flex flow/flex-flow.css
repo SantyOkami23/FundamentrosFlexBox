@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  border: 3px solid black;
+  height: 200px;
+}
+
+.container {
+  /* flex-flow: row nowrap; 
+  flex-flow: column wrap;
+  flex-flow: column wrap-reverse;
+  flex-flow: row-reverse nowrap; */
+  flex-flow: column wrap;
+}
+
+.item {
+  background-color: lightsalmon;
+  color: white;
+  margin: 5px;
+  padding: 20px;
+  border-radius: 8px;
+}
